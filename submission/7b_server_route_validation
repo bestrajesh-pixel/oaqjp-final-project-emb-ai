@@ -1,0 +1,14 @@
+Actual local Flask test-client validation:
+
+GET / status: 200
+Blank text status: 400
+Blank text body: Invalid text. Please enter a statement to analyze.
+
+Mock-only normal route validation (synthetic detector result; not Watson):
+Normal route status with MOCK detector: 200
+Normal route body with MOCK detector: For the given statement, the system response is 'anger': 0.01, 'disgust': 0.01, 'fear': 0.02, 'joy': 0.95 and 'sadness': 0.01. The dominant emotion is joy.
+
+Mock-only service-error validation (simulated ConnectionError; not a live
+Watson result):
+Service error status with MOCK connection failure: 503
+Service error body: The emotion service is unavailable. Please try again later.

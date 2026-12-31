@@ -1,0 +1,14 @@
+Actual command: python3 submission/5c_mocked_unit_testing.py
+
+test_blank_text_skips_request (__main__.TestEmotionDetectorWithMocks.test_blank_text_skips_request) ... ok
+test_each_dominant_emotion_from_mock_response (__main__.TestEmotionDetectorWithMocks.test_each_dominant_emotion_from_mock_response) ... ok
+test_http_400_returns_empty_scores (__main__.TestEmotionDetectorWithMocks.test_http_400_returns_empty_scores) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+
+These are mocked implementation tests. They use synthetic test fixtures and
+do not represent live Watson NLP responses or replace the five requested live
+tests.

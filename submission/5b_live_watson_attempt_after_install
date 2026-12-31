@@ -1,0 +1,17 @@
+Actual command:
+/tmp/emotion-detector-venv/bin/python -m unittest -v test_emotion_detection.py
+
+Result: all five live tests were attempted, and all five ended in ERROR while
+the requests library tried to resolve the Watson host. The actual exception
+was requests.exceptions.ConnectionError caused by NameResolutionError for
+sn-watson-emotion.labs.skills.network. No Watson responses or emotion scores
+were received.
+
+The unittest summary was:
+
+Ran 5 tests in 0.029s
+
+FAILED (errors=5)
+
+This is live-call failure evidence, not a passing result. The complete test
+source remains in test_emotion_detection.py and submission/5a_unit_testing.

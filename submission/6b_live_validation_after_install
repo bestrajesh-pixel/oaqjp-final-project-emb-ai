@@ -1,0 +1,12 @@
+The isolated dependency install succeeded. A local Flask test-client request
+with the required statement reached the real Watson-backed detector:
+
+Actual request text: I think I am having fun
+Actual Watson-backed route status: 503
+Actual route body: The emotion service is unavailable. Please try again later.
+
+The detector raised a requests connection error because DNS could not resolve
+sn-watson-emotion.labs.skills.network in this environment. This is not a
+Watson response. A successful Q11 browser screenshot with actual scores is
+therefore unavailable locally; run the stated browser steps in the IBM Skills
+Network lab after starting its Watson service.

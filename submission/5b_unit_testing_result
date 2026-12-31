@@ -1,0 +1,44 @@
+Actual command: python3 -m unittest -v test_emotion_detection.py
+
+test_emotion_detection (unittest.loader._FailedTest.test_emotion_detection) ... ERROR
+
+======================================================================
+ERROR: test_emotion_detection (unittest.loader._FailedTest.test_emotion_detection)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_emotion_detection
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/unittest/loader.py", line 141, in loadTestsFromName
+    module = __import__(module_name)
+  File "/Users/rajesh.kumar1/Documents/ibm cert/oaqjp-final-project-emb-ai/test_emotion_detection.py", line 5, in <module>
+    from EmotionDetection import emotion_detector
+  File "/Users/rajesh.kumar1/Documents/ibm cert/oaqjp-final-project-emb-ai/EmotionDetection/__init__.py", line 1, in <module>
+    from .emotion_detection import emotion_detector
+  File "/Users/rajesh.kumar1/Documents/ibm cert/oaqjp-final-project-emb-ai/EmotionDetection/emotion_detection.py", line 3, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+
+No live Watson tests ran. Install requirements in the IBM Skills Network lab
+and rerun the command; do not treat this result as a passing test.
+
+Follow-up live attempt after installing dependencies in an isolated virtual
+environment:
+
+test_anger ... ERROR
+test_disgust ... ERROR
+test_fear ... ERROR
+test_joy ... ERROR
+test_sadness ... ERROR
+
+Ran 5 tests in 0.029s
+
+FAILED (errors=5)
+
+All five live calls failed with requests.exceptions.ConnectionError caused
+by DNS resolution failure for sn-watson-emotion.labs.skills.network. No
+Watson response was received. The additional run summary is also preserved in
+submission/5b_live_watson_attempt_after_install.

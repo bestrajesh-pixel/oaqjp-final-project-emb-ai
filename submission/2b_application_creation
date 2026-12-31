@@ -1,0 +1,20 @@
+Actual Python 3.15.2 interactive-shell attempt (captured in this environment):
+
+>>> from emotion_detection import emotion_detector
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+    from emotion_detection import emotion_detector
+  File "/Users/rajesh.kumar1/Documents/ibm cert/oaqjp-final-project-emb-ai/emotion_detection.py", line 3, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+>>> emotion_detector("I love this new technology.")
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+    emotion_detector("I love this new technology.")
+    ^^^^^^^^^^^^^^^^
+NameError: name 'emotion_detector' is not defined
+
+Blocker: the requests dependency is unavailable and network access could not
+resolve pypi.org, so the Watson endpoint was not reached. Install dependencies
+in the IBM Skills Network lab using `python3 -m pip install requests`, then
+repeat the two interactive-shell commands above.
