@@ -1,21 +1,9 @@
-Actual Python 3.15.2 interactive-shell attempt (captured in this environment):
-
+Script started on 2026-12-31 02:23:00-05:00 [TERM="xterm-color" TTY="/dev/pts/0" COLUMNS="97" LINES="31"]
+Python 3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
 >>> from EmotionDetection import emotion_detector
-Traceback (most recent call last):
-  File "<stdin>", line 1, in <module>
-    from EmotionDetection import emotion_detector
-  File "/Users/rajesh.kumar1/Documents/ibm cert/oaqjp-final-project-emb-ai/EmotionDetection/__init__.py", line 1, in <module>
-    from .emotion_detection import emotion_detector
-  File "/Users/rajesh.kumar1/Documents/ibm cert/oaqjp-final-project-emb-ai/EmotionDetection/emotion_detection.py", line 3, in <module>
-    import requests
-ModuleNotFoundError: No module named 'requests'
 >>> emotion_detector("I hate working long hours")
-Traceback (most recent call last):
-  File "<stdin>", line 1, in <module>
-    emotion_detector("I hate working long hours")
-    ^^^^^^^^^^^^^^^^
-NameError: name 'emotion_detector' is not defined
+{'anger': 0.64949876, 'disgust': 0.03718168, 'fear': 0.05612277, 'joy': 0.00862553, 'sadness': 0.1955148, 'dominant_emotion': 'anger'}
+>>> exit()
 
-The interactive import could not proceed because the requests dependency is
-missing. Installing requirements in the IBM Skills Network lab and rerunning
-the commands above is required for the real service output.
+Script done on 2026-12-31 02:23:47-05:00 [COMMAND_EXIT_CODE="0"]

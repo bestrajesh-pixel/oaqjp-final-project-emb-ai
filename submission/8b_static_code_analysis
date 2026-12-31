@@ -1,9 +1,4 @@
-Command:
-/tmp/emotion-detector-venv/bin/pylint --persistent=n --reports=n EmotionDetection/emotion_detection.py EmotionDetection/__init__.py server.py test_emotion_detection.py
 
 ------------------------------------
 Your code has been rated at 10.00/10
 
-Pylint 4.2.1. The `invalid-name` rule is disabled only in
-EmotionDetection/__init__.py because the assessment requires that exact
-capitalized package name. The live Watson test module is included in this run.

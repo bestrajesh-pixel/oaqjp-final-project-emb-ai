@@ -1,18 +1,9 @@
-Actual Python 3.15.2 interactive-shell attempt (using the Q4 implementation):
-
+Script started on 2026-12-31 02:07:28-05:00 [TERM="xterm-color" TTY="/dev/pts/0" COLUMNS="97" LINES="31"]
+Python 3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
 >>> from emotion_detection import emotion_detector
-Traceback (most recent call last):
-  File "<stdin>", line 1, in <module>
-    from emotion_detection import emotion_detector
-  File "/Users/rajesh.kumar1/Documents/ibm cert/oaqjp-final-project-emb-ai/emotion_detection.py", line 3, in <module>
-    import requests
-ModuleNotFoundError: No module named 'requests'
 >>> emotion_detector("I am so happy I am doing this")
-Traceback (most recent call last):
-  File "<stdin>", line 1, in <module>
-    emotion_detector("I am so happy I am doing this")
-    ^^^^^^^^^^^^^^^^
-NameError: name 'emotion_detector' is not defined
+{'anger': 0.0043079085, 'disgust': 0.00041127237, 'fear': 0.0037504788, 'joy': 0.9918804, 'sadness': 0.014091322, 'dominant_emotion': 'joy'}
+>>> cd /home/project/oaqjp-final-project-emb-ai[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kexit()
 
-No response or emotion result was produced. Installing dependencies in the IBM
-Skills Network lab is required to complete this live Watson activity.
+Script done on 2026-12-31 02:08:19-05:00 [COMMAND_EXIT_CODE="0"]
