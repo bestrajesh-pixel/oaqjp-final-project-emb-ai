@@ -24,7 +24,7 @@ def emotion_detector_route():
     except requests.exceptions.RequestException:
         return "The emotion service is unavailable. Please try again later.", 503
     if result["dominant_emotion"] is None:
-        return "Invalid text. Please enter a statement to analyze.", 400
+        return "Invalid text! Please try again!", 400
 
     return (
         "For the given statement, the system response is "
